@@ -127,9 +127,3 @@ reports/
 - Disk usage
 - JSON export
 - HTML reports
-
----
-
-## License
-
-MIT
