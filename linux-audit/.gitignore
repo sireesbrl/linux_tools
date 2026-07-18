@@ -1,0 +1,3 @@
+__pycache__/
+reports/*.md
+!reports/example_report.md
